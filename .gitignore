@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+
+# Local API key — never commit. See src/config.example.js for the template.
+src/config.js
+
+# Editor / interpreter files
+.Rhistory
+*.swp
+*.swo
