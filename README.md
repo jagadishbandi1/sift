@@ -8,6 +8,14 @@ page — brand, item type, fit, color, price, rating, whatever fits.
 Non-matching items fade out in place. Nothing about the filter set is hardcoded
 per site.
 
+<!-- Record a ~10s screen capture of Sift filtering a real site (Amazon,
+Gymshark, YoungLA), export as GIF, save to docs/demo.gif, and uncomment: -->
+<!-- ![Sift filtering a live product page](docs/demo.gif) -->
+
+<p align="center">
+  <sub>demo GIF coming soon — replace this line with an image once recorded</sub>
+</p>
+
 ## How it works
 
 1. The content script finds the page's item group (product grid, job listings,
